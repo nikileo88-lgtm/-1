@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doctors>
+  <doctor>
+    <id>doc-86c31cf6-cca0-420d-ad14-e5e18cc728d6</id>
+    <internal_id>86c31cf6-cca0-420d-ad14-e5e18cc728d6</internal_id>
+    <name>Аракелян Давид Айказович</name>
+    <specialization>Стоматолог-хирург, стоматолог-имплантолог</specialization>
+    <clinic>Стоматология «Лайт Клиник» на Яна Полуяна (ранее «DC Dentistry Clinic»)</clinic>
+    <clinic_address>ул. им. Яна Полуяна, д. 43</clinic_address>
+    <experience_years>8</experience_years>
+    <degree></degree>
+    <rank></rank>
+    <category></category>
+    <description>Аракелян Давид Айказович, Краснодар: стоматолог-хирург, стоматолог-имплантолог, 16 отзывов пациентов, места работы, стаж 7 лет, запись на приём ☎ +7 861 212-32-81.</description>
+    <photo_url>https://prodoctorov.ru/media/photo/krasnodar/doctorimage/693339/3200442-693339-arakelyan_square.jpg?t=1767985586</photo_url>
+    <last_parsed>2026-06-09</last_parsed>
+    <reviews_total_count>16</reviews_total_count>
+    <average_rating>4.8</average_rating>
+    <education>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2018</finish_year>
+        <type>Базовое образование</type>
+        <specialization>Стоматология</specialization>
+      </entry>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2020</finish_year>
+        <type>Ординатура</type>
+        <specialization>Челюстно-лицевая хирургия</specialization>
+      </entry>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2024</finish_year>
+        <type>Ординатура</type>
+        <specialization>Стоматология общей практики</specialization>
+      </entry>
+    </education>
+    <job>
+      <entry>
+        <organization>ГБУЗ «КБСМП города Краснодара» МЗКК</organization>
+        <period_years>2017-2020</period_years>
+        <position>Мед. брат выездной бригады ССМП</position>
+      </entry>
+    </job>
+    <certificates>
+      <entry>
+        <organization></organization>
+        <finish_year>2018</finish_year>
+        <name>Regeniration day</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2018</finish_year>
+        <name>Basic Life Support (BLS)</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2020</finish_year>
+        <name>Пародонтология в ежедневной клинической практике</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2020</finish_year>
+        <name>Тотальная реабилитация. Усложненные протоколы простыми словами</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2020</finish_year>
+        <name>Предсказуемый успех в имплантологии. Преимущества системы ICX</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2020</finish_year>
+        <name>Введение в имплантологию</name>
+      </entry>
+      <entry>
+        <organization>влияющие на стабильность костной ткани</organization>
+        <finish_year>2021</finish_year>
+        <name>Отсутствие убыли костной ткани, миф или реальность. Факторы</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2021</finish_year>
+        <name>Полный протокол моделирования и изготовления хирургических шаблонов</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2021</finish_year>
+        <name>Мастер-класс по планированию имплантации с применением хирургических шаблонов</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2021</finish_year>
+        <name>Осложнения имплантологического лечения</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2022</finish_year>
+        <name>Розовая эстетика: планирование и реализация</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2022</finish_year>
+        <name>Устранение рецессии десны. Перезагрузка</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2022</finish_year>
+        <name>Базовые аспекты протезирования</name>
+      </entry>
+      <entry>
+        <organization>продвинутый уровень</organization>
+        <finish_year>2022</finish_year>
+        <name>Администратор клиники</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2023</finish_year>
+        <name>Минимально инвазивные протоколы аугментации тканей вокруг имплантатов</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2023</finish_year>
+        <name>Прогнозируемый Синус-Лифтинг</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2023</finish_year>
+        <name>Тотальная реабилитация пациентов. Концепция All-On-4</name>
+      </entry>
+    </certificates>
+  </doctor>
+  <doctor>
+    <id>doc-c8187276-a657-42a9-8d10-dddc1606e948</id>
+    <internal_id>c8187276-a657-42a9-8d10-dddc1606e948</internal_id>
+    <name>Вожжова Марина Сергеевна</name>
+    <specialization>Стоматолог-гигиенист</specialization>
+    <clinic>Стоматология «Неодент»</clinic>
+    <clinic_address>Карасунский район, ул. Фабричная, 5</clinic_address>
+    <experience_years>2</experience_years>
+    <degree></degree>
+    <rank></rank>
+    <category></category>
+    <description>Вожжова Марина Сергеевна, Краснодар: стоматолог-гигиенист, 1 отзыв пациентов, места работы, стаж 1 год.</description>
+    <photo_url>https://prodoctorov.ru/media/photo/krasnodar/doctorimage/1227503/4351958-1227503-vozhzhova_square.jpg?t=1777561988</photo_url>
+    <last_parsed>2026-06-09</last_parsed>
+    <reviews_total_count>1</reviews_total_count>
+    <average_rating>2.3</average_rating>
+    <education>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2024</finish_year>
+        <type>Базовое образование</type>
+        <specialization>Стоматология</specialization>
+      </entry>
+    </education>
+    <job></job>
+    <certificates></certificates>
+  </doctor>
+  <doctor>
+    <id>doc-0d441521-eeea-4cdc-9c67-70085b350e10</id>
+    <internal_id>0d441521-eeea-4cdc-9c67-70085b350e10</internal_id>
+    <name>Кудрявцева Ирина Андреевна</name>
+    <specialization>Стоматолог-гигиенист</specialization>
+    <clinic>Стоматология «Неодент»</clinic>
+    <clinic_address>Карасунский район, ул. Фабричная, 5</clinic_address>
+    <experience_years>4</experience_years>
+    <degree></degree>
+    <rank></rank>
+    <category></category>
+    <description>Кудрявцева Ирина Андреевна, Краснодар: стоматолог-гигиенист, 1 отзыв пациентов, места работы, стаж 4 года.</description>
+    <photo_url>https://prodoctorov.ru/media/photo/krasnodar/doctorimage/1280860/3448874-1280860-kudryavceva_square.jpg?t=1776600527</photo_url>
+    <last_parsed>2026-06-09</last_parsed>
+    <reviews_total_count>1</reviews_total_count>
+    <average_rating>2.2</average_rating>
+    <education></education>
+    <job></job>
+    <certificates></certificates>
+  </doctor>
+  <doctor>
+    <id>doc-ea964ebb-2eb7-40bd-b6fe-e36ad04680df</id>
+    <internal_id>ea964ebb-2eb7-40bd-b6fe-e36ad04680df</internal_id>
+    <name>Надер Марина Салаховна</name>
+    <specialization>Стоматолог</specialization>
+    <clinic>Стоматология «Неодент»</clinic>
+    <clinic_address>Карасунский район, ул. Фабричная, 5</clinic_address>
+    <experience_years>2</experience_years>
+    <degree></degree>
+    <rank></rank>
+    <category></category>
+    <description>Надер Марина Салаховна, Краснодар: стоматолог, 2 отзыва пациентов, места работы, стаж 1 год.</description>
+    <photo_url>https://prodoctorov.ru/media/photo/krasnodar/doctorimage/1105320/3214850-1105320-nader_square.jpg?t=1776600527</photo_url>
+    <last_parsed>2026-06-09</last_parsed>
+    <reviews_total_count>2</reviews_total_count>
+    <average_rating>2.9</average_rating>
+    <education>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2024</finish_year>
+        <type>Базовое образование</type>
+        <specialization>Стоматология</specialization>
+      </entry>
+    </education>
+    <job>
+      <entry>
+        <organization>Неодет</organization>
+        <period_years>2022-2026</period_years>
+        <position>Стоматолог-терапевт</position>
+      </entry>
+    </job>
+    <certificates>
+      <entry>
+        <organization></organization>
+        <finish_year>2022</finish_year>
+        <name>«En_do и Prep. Взгляд генералиста»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2022</finish_year>
+        <name>«Базовые аспекты протезирования»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2023</finish_year>
+        <name>Всероссийский стоматологический конгресс</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2023</finish_year>
+        <name>«iTop индивидуальный тренинг стоматологической практики»</name>
+      </entry>
+    </certificates>
+  </doctor>
+  <doctor>
+    <id>doc-116e9f94-3689-40a4-8f5b-226722e10777</id>
+    <internal_id>116e9f94-3689-40a4-8f5b-226722e10777</internal_id>
+    <name>Немчинская Надежда Павловна</name>
+    <specialization>Стоматолог-эндодонтист</specialization>
+    <clinic>Стоматология «Неодент»</clinic>
+    <clinic_address>Карасунский район, ул. Фабричная, 5</clinic_address>
+    <experience_years>19</experience_years>
+    <degree></degree>
+    <rank></rank>
+    <category></category>
+    <description>Немчинская Надежда Павловна, Краснодар: стоматолог-эндодонтист, 22 отзыва пациентов, места работы, стаж 18 лет, запись на приём ☎ +7 861 212-07-30.</description>
+    <photo_url>https://prodoctorov.ru/media/photo/krasnodar/doctorimage/109080/2459713-109080-nemchinskaya_square.jpg</photo_url>
+    <last_parsed>2026-05-24</last_parsed>
+    <reviews_total_count>22</reviews_total_count>
+    <average_rating>4.7</average_rating>
+    <education>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2007</finish_year>
+        <type>Базовое образование</type>
+        <specialization>Стоматология</specialization>
+      </entry>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2008</finish_year>
+        <type>Интернатура</type>
+        <specialization>Стоматология общей практики Стоматология общей практики</specialization>
+      </entry>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2009</finish_year>
+        <type>Циклы переподготовки</type>
+        <specialization>Стоматология терапевтическая Стоматология терапевтическая</specialization>
+      </entry>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2013</finish_year>
+        <type>Циклы переподготовки</type>
+        <specialization>Стоматология ортопедическая Стоматология ортопедическая</specialization>
+      </entry>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2014</finish_year>
+        <type>Циклы переподготовки</type>
+        <specialization>Стоматология терапевтическая Стоматология терапевтическая</specialization>
+      </entry>
+    </education>
+    <job></job>
+    <certificates></certificates>
+  </doctor>
+  <doctor>
+    <id>doc-b54e056a-dcbd-4563-9e42-83145e9d6876</id>
+    <internal_id>b54e056a-dcbd-4563-9e42-83145e9d6876</internal_id>
+    <name>Орфаниди Юрий Дмитриевич</name>
+    <specialization>Стоматолог-хирург</specialization>
+    <clinic>Стоматология «Неодент»</clinic>
+    <clinic_address>Карасунский район, ул. Фабричная, 5</clinic_address>
+    <experience_years>14</experience_years>
+    <degree></degree>
+    <rank></rank>
+    <category></category>
+    <description>Орфаниди Юрий Дмитриевич, Краснодар: стоматолог-хирург, 19 отзывов пациентов, места работы, стаж 13 лет.</description>
+    <photo_url>https://prodoctorov.ru/media/photo/krasnodar/doctorimage/176890/14611-176890-orfanidi_square.jpg?t=1719572841</photo_url>
+    <last_parsed>2026-06-09</last_parsed>
+    <reviews_total_count>19</reviews_total_count>
+    <average_rating>4.3</average_rating>
+    <education>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2012</finish_year>
+        <type>Базовое образование</type>
+        <specialization>Стоматология</specialization>
+      </entry>
+    </education>
+    <job></job>
+    <certificates>
+      <entry>
+        <organization></organization>
+        <finish_year>2015</finish_year>
+        <name>Планирование хирургического протокола на имплантах</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2016</finish_year>
+        <name>Современные аспекты дентальной имплантации</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2017</finish_year>
+        <name>Рациональное сокращение сроков лечения. Профилактика осложнений в имплантологии</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2017</finish_year>
+        <name>Реабилитацияпациентов с полной адентией с использованием дентальных имплантатов</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2018</finish_year>
+        <name>Устранение рецессий десны. Тоннельная техника. Корональное смещение трапециевидного лоскута.</name>
+      </entry>
+    </certificates>
+  </doctor>
+  <doctor>
+    <id>doc-9419cb08-15a6-407e-be73-5c3caf106971</id>
+    <internal_id>9419cb08-15a6-407e-be73-5c3caf106971</internal_id>
+    <name>Павлус Давид Геннадьевич</name>
+    <specialization>Стоматолог-ортопед</specialization>
+    <clinic>Стоматология «Неодент»</clinic>
+    <clinic_address>Карасунский район, ул. Фабричная, 5</clinic_address>
+    <experience_years>11</experience_years>
+    <degree></degree>
+    <rank></rank>
+    <category></category>
+    <description>Павлус Давид Геннадьевич, Краснодар: стоматолог-ортопед, 11 отзывов пациентов, места работы, стаж 10 лет.</description>
+    <photo_url>https://prodoctorov.ru/media/photo/krasnodar/doctorimage/486569/266208-486569-pavlus_square.jpg?t=1779819870</photo_url>
+    <last_parsed>2026-06-09</last_parsed>
+    <reviews_total_count>11</reviews_total_count>
+    <average_rating>4.7</average_rating>
+    <education>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2015</finish_year>
+        <type>Базовое образование</type>
+        <specialization>Ординатура</specialization>
+      </entry>
+    </education>
+    <job>
+      <entry>
+        <organization>ООО «Маэстро»</organization>
+        <period_years>2015-2023</period_years>
+        <position>Стоматолог-ортопед</position>
+      </entry>
+    </job>
+    <certificates>
+      <entry>
+        <organization></organization>
+        <finish_year>2016</finish_year>
+        <name>«Препарирование сильно разрушенных зубов под литые культевые вкладки. Методы прямого и непрямого моделирования»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2016</finish_year>
+        <name>«Препарирование зубов под металлокерамические и безметалловые конструкции»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2017</finish_year>
+        <name>«Протезирование на имплантах»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2017</finish_year>
+        <name>«Клинические этапы изготовления полных съемных протезов»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2017</finish_year>
+        <name>«Виниры от А до Я»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2018</finish_year>
+        <name>«Стоматологическая система и фундаментальные основы функции. Инструменты и условия корректного восстановления функции стоматологической системы. Артикуляторы и лицевые дуги. Аксиография»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2018</finish_year>
+        <name>«Планирование ортопедического протокола на имплантах»</name>
+      </entry>
+      <entry>
+        <organization>авторский курс Mauro Fradeani</organization>
+        <finish_year>2018</finish_year>
+        <name>«Революция в протезировании»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2018</finish_year>
+        <name>«Планирование ортопедического лечения. От сбора анамнеза до презентации клинического случая пациенту»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2018</finish_year>
+        <name>«Адгезивные керамические реставрации в практике врача-стоматолога»</name>
+      </entry>
+    </certificates>
+  </doctor>
+  <doctor>
+    <id>doc-9539ea22-e86f-4f48-9802-7df8c658e944</id>
+    <internal_id>9539ea22-e86f-4f48-9802-7df8c658e944</internal_id>
+    <name>Хе Сергей Андреевич</name>
+    <specialization>Стоматолог-ортодонт, детский ортодонт</specialization>
+    <clinic>Стоматология «Ла Дента»</clinic>
+    <clinic_address>ул. Скорняжная, д. 81</clinic_address>
+    <experience_years>5</experience_years>
+    <degree></degree>
+    <rank></rank>
+    <category></category>
+    <description>Хе Сергей Андреевич, Краснодар: стоматолог-ортодонт, детский ортодонт, 11 отзывов пациентов, места работы, стаж 4 года, запись на приём ☎ +7 861 217-76-12.</description>
+    <photo_url>https://prodoctorov.ru/media/photo/krasnodar/doctorimage/1099891/2442063-1099891-he_square.jpg?t=1757490443</photo_url>
+    <last_parsed>2026-06-09</last_parsed>
+    <reviews_total_count>11</reviews_total_count>
+    <average_rating>4.7</average_rating>
+    <education>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2021</finish_year>
+        <type>Базовое образование</type>
+        <specialization>Стоматология</specialization>
+      </entry>
+    </education>
+    <job></job>
+    <certificates></certificates>
+  </doctor>
+  <doctor>
+    <id>doc-feeb875e-53b6-41e4-8684-56e4aea34262</id>
+    <internal_id>feeb875e-53b6-41e4-8684-56e4aea34262</internal_id>
+    <name>Чич Саида Абрековна</name>
+    <specialization>Стоматолог</specialization>
+    <clinic>Стоматология «Неодент»</clinic>
+    <clinic_address>Карасунский район, ул. Фабричная, 5</clinic_address>
+    <experience_years>10</experience_years>
+    <degree></degree>
+    <rank></rank>
+    <category></category>
+    <description>Чич Саида Абрековна, Краснодар: стоматолог, 35 отзывов пациентов, места работы, стаж 9 лет.</description>
+    <photo_url>https://prodoctorov.ru/media/photo/krasnodar/doctorimage/450249/3487072-450249-chich_square.jpg?t=1776600527</photo_url>
+    <last_parsed>2026-06-09</last_parsed>
+    <reviews_total_count>35</reviews_total_count>
+    <average_rating>4.6</average_rating>
+    <education>
+      <entry>
+        <organization>Кубанский государственный медицинский университет</organization>
+        <finish_year>2018</finish_year>
+        <type>Ординатура</type>
+        <specialization>Стоматология общей практики</specialization>
+      </entry>
+    </education>
+    <job></job>
+    <certificates>
+      <entry>
+        <organization>г. Майкоп</organization>
+        <finish_year>2015</finish_year>
+        <name>Конференция и Мастер класс «По эндодонтии»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2015</finish_year>
+        <name>«Актуальные вопросы применения  3D технологии в современной стоматологической практике»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2016</finish_year>
+        <name>«Научно-практическая конференция Новейшие достижения в стоматологии»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2016</finish_year>
+        <name>Участник курса «Ревизия системы корневого канала и прогноз эндодонтически леченного зуба»</name>
+      </entry>
+      <entry>
+        <organization></organization>
+        <finish_year>2017</finish_year>
+        <name>Мастер класс «Планирование ортопедического протокола на имплантатах»</name>
+      </entry>
+      <entry>
+        <organization>г. Краснодар</organization>
+        <finish_year>2018</finish_year>
+        <name>«Ирригация корневого канала. Техника и методики»</name>
+      </entry>
+      <entry>
+        <organization>г. Москва</organization>
+        <finish_year>2019</finish_year>
+        <name>Участие в курсе «Фронтальные реставрации»</name>
+      </entry>
+    </certificates>
+  </doctor>
+</doctors>
